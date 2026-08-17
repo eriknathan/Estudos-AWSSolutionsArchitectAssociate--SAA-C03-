@@ -1,0 +1,47 @@
+# ── Terraform ────────────────────────────────────────────────
+# Diretório local de plugins/providers baixados
+**/.terraform/
+
+# Arquivos de estado — contêm dados reais do ambiente provisionado
+# (IDs de recursos, IPs, ARNs) e nunca devem ir para o Git
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+
+# Arquivos de variáveis — normalmente contêm dados sensíveis
+# (IPs, e-mails, tokens). Mantenha apenas um *.tfvars.example versionado
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Planos salvos e logs de crash
+*.tfplan
+crash.log
+crash.*.log
+
+# Overrides locais (nunca devem ser versionados)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config (pode conter credenciais)
+.terraformrc
+terraform.rc
+
+# ── Credenciais e segredos ──────────────────────────────────
+.env
+.env.*
+*.pem
+*.key
+credentials
+credentials.json
+aws_credentials
+
+# ── Sistema operacional ─────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Editores ─────────────────────────────────────────────────
+.vscode/
+.idea/
